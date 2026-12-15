@@ -34,7 +34,10 @@ def main():
         s = find_factors_sum(n)
 
 
-        g = sieve(int(sqrt(n)))
+        primes = sieve(int(sqrt(n))+1)
+
+        #for g
+
 
         print(g)
 
