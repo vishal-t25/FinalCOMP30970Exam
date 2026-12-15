@@ -27,6 +27,7 @@ def main():
 
     possible = False
 
+    print(times1)
     for r in rotations:
         rotated_times = list(map(lambda x: (x - r) % 360000 , times2))
 
