@@ -30,7 +30,7 @@ def main():
                 c.append(weight)
                 dp.append(c)
 
-        #print(f"{dp}\n")  
+        print(f"{dp}\n")  
 
     max_len = -1
     for d in dp:
