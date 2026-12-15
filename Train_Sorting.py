@@ -14,9 +14,9 @@ def main():
     dp = [deque()]
 
 
-    max = int(inp[1])
+    max_w = int(inp[1])
 
-    min = int(inp[1])
+    min_w = int(inp[1])
 
 
 
@@ -46,8 +46,8 @@ def main():
                 c.append(weight)
                 dp.append(c)
 
-            max = min(max, c[-1])
-            min = max(min, c[0])
+            max_w = min(max, c[-1])
+            min_w = max(min, c[0])
                 
 
         print(f"{dp}\n")  
