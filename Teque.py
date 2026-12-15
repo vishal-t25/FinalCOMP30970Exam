@@ -60,6 +60,7 @@ for _ in range(num_commands):
             i = v
             curr = head
             while i > 0:
+                print(curr.val)
                 curr = curr.next
                 i -= 1
             print(curr.val)
