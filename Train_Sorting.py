@@ -16,6 +16,7 @@ def main():
         weight = int(input())
 
         for c in dp:
+            print(c)
             curr_dp.append(c)
 
             if c and c[0] > weight:
