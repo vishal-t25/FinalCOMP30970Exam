@@ -9,7 +9,7 @@ class Teque:
 
 
 
-head = None
+head = Teque()
 
 tail = head
 
@@ -24,7 +24,7 @@ for _ in range(num_commands):
 
     match command:
         case "push_back":
-            if tail:
+            if tail.val:
                 new = Teque(prev = tail, val = v)
                 tail.next = new
             else:
@@ -34,7 +34,7 @@ for _ in range(num_commands):
             if mid.next and (size +1) % 2 == 1:
                 mid = mid.next
         case "push_front":
-            if head:
+            if head.val:
                 new = Teque(next = head, val = v)
                 head.prev = new
             else:
@@ -44,7 +44,7 @@ for _ in range(num_commands):
                 mid = mid.next
             
         case "push_middle":
-            if mid:
+            if mid.val:
                 new = Teque(next = mid.next, prev = mid, val = v)
                 mid.next = new
                 mid = new
