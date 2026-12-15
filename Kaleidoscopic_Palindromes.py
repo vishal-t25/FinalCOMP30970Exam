@@ -31,7 +31,7 @@ cur = pals
 for base in range(3, bases+1):
     cur = {x for x in cur if is_pal(x,base)}
 
-print(sum(a<=x<= b for x in cur))
+print(sum(min_n<=x<= max_n for x in cur))
 
 
 
