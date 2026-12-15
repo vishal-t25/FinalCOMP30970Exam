@@ -24,6 +24,19 @@ def main():
 
     count += (left//distance_between) + (right//distance_between)
 
+    i = 0
+
+    while i < num_birds - 1:
+        j = i+1
+
+        curr_dist = birds[j] - birds[i]
+
+        count += (curr_dist// distance_between)
+
+
+
+
+
     print(count)
 
 
