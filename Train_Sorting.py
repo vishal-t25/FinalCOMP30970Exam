@@ -39,8 +39,8 @@ def main():
                 dp.append(c)
                 #appended = True
 
-            if appended:
-                continue
+            #if appended:
+                #continue
 
         print(f"{dp}\n")  
 
