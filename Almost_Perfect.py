@@ -34,11 +34,11 @@ def main():
         s = find_factors_sum(n)
 
 
-        g = sieve(n)
+        g = sieve(int(sqrt(n)))
 
         print(g)
 
-        
+
         if abs(s - n) == 0:
             print(f"{n} perfect")
         elif abs(s - n) <= 2:
