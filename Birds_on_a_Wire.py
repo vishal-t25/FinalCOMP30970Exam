@@ -1,0 +1,17 @@
+length_wire, distance_between, num_birds = map(int, input().split())
+
+birds = []
+for _ in range(num_birds):
+    birds.append(int(input()))
+
+birds.sort()
+
+count = num_birds
+
+left = birds[0] - 6
+
+right = (length_wire - 6) - birds[-1]
+
+count += (left//distance_between) + (right//distance_between)
+
+print(count)
