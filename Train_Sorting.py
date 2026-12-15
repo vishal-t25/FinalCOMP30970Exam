@@ -14,9 +14,17 @@ def main():
     dp = [deque()]
 
 
+    max = int(inp[1])
 
-    for i in range(1,num_trains+1):
+    min = int(inp[1])
+
+
+
+    for i in range(2,num_trains+1):
         weight = int(inp[i])
+
+        if weight < max and weight > min:
+            continue
 
         i = 0
         n = len(dp)
@@ -29,18 +37,18 @@ def main():
             if c and c[0] > weight:
                 c.appendleft(weight)
                 dp.append(c)
-                #appended = True
+                
             elif c and c[-1] < weight:
                 c.append(weight)
                 dp.append(c)
-                #appended = True
+                
             elif not c:
                 c.append(weight)
                 dp.append(c)
-                #appended = True
 
-            #if appended:
-                #continue
+            max = min(max, c[-1])
+            min = max(min, c[0])
+                
 
         print(f"{dp}\n")  
 
