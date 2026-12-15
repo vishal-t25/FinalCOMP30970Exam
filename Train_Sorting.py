@@ -18,7 +18,7 @@ def main():
         for i in range(n):
             c = dp[i].copy()
 
-            print(c)
+            #print(c)
 
             if c and c[0] > weight:
                 c.appendleft(weight)
@@ -30,7 +30,7 @@ def main():
                 c.append(weight)
                 dp.append(c)
 
-        print(f"{dp}\n")  
+        #print(f"{dp}\n")  
 
     max_len = -1
     for d in dp:
