@@ -1,7 +1,7 @@
 import sys
 from math import sqrt
 
-from itertools import combinations,permutations
+from itertools import combinations,permutations, product
 
 def main():
 
@@ -69,11 +69,12 @@ def main():
 
         print(factors)
 
-        i = len(factors)
+        i = len(factors) - 1
 
         while i > 0:
-            tsum += sum(list(map(sum,combinations(factors,i))))
+            tsum += sum(list(map(product,combinations(factors,i))))
             i -= 1
+
 
         print(tsum)
 
