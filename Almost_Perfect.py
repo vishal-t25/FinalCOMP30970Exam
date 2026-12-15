@@ -73,7 +73,7 @@ def main():
 
         while i > 0:
 
-            combs = combinations(factors,i)
+            combs = list(combinations(factors,i))
 
             for c in combs:
                 tsum += prod(combs)
