@@ -50,7 +50,7 @@ def main():
             min_w = max(min_w, c[0])
                 
 
-        print(f"{dp}\n")  
+        #print(f"{dp}\n")  
 
     max_len = -1
     for d in dp:
