@@ -5,15 +5,9 @@ def main():
 
     times1.sort()
 
-    '''diff = times1[-1]
-
-    inp = list(map(int, input().split()))
-
-    times2 = list(map(lambda x: (x - diff) % 360000 , inp))
-
-    times3 = list(map(lambda x: (x - diff) % 180000 , inp))
-
-    #times3 = list(map(lambda x: (x - diff) % 180000, inp))'''
+    '''idea is that one of the numbers must be the starting hand, checks each
+    hand to see if it could be that one. Too inefficient though, maybe some way to 
+    implement KMP'''
 
     times2 = list(map(int, input().split()))
     times2.sort()

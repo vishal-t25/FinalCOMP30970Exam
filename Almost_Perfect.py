@@ -33,6 +33,8 @@ def main():
 
         return sum'''
 
+    '''Too inefficient again'''
+
 
     def find_prime_factors(primes, number):
 
