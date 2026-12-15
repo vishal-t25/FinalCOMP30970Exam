@@ -20,7 +20,7 @@ def main():
         for i in range (2, int(sqrt(x) + 1)):
             j = i
             while (x % j == 0):
-                sum += j
+                sum += j + (x//j)
                 j = j * i
 
         return sum
