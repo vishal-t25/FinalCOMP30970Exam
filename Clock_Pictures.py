@@ -25,7 +25,7 @@ def main():
 
         rotations.add(r)
 
-    possible = False
+    possible = True
 
     print(times1)
     for r in rotations:
@@ -35,11 +35,9 @@ def main():
 
         for i in range(n):
             if times1[i] != rotated_times[i]:
+                possible = False
                 continue
 
-            if i == n-1:
-                print(rotated_times)
-                possible = True
 
         if possible:
             print("possible")
