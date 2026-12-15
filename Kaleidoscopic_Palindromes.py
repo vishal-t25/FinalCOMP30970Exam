@@ -5,7 +5,7 @@ min_n, max_n, bases = map(int, input().split())
 def is_pal(x, base):
     digits = []
 
-    while x // base > 0:
+    while x > 0:
         digits.append(x %base)
         x = x // base
 
