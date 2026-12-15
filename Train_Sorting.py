@@ -16,7 +16,7 @@ def main():
         i = 0
         n = len(dp)
         for i in range(n):
-            c = dp[i]
+            c = dp[i].copy()
 
             print(c)
 
