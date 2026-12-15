@@ -39,7 +39,7 @@ def main():
         #for g
 
 
-        print(g)
+        print(primes)
 
 
         if abs(s - n) == 0:
