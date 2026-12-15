@@ -66,7 +66,6 @@ def main():
 
         factors = find_prime_factors(primes, n)
 
-        factors.append(1)
 
         print(factors)
 
@@ -78,9 +77,9 @@ def main():
 
         print(tsum)
 
-        if abs(s - n) == 0:
+        if abs(tsum - n) == 0:
             print(f"{n} perfect")
-        elif abs(s - n) <= 2:
+        elif abs(tsum - n) <= 2:
             print(f"{n} almost perfect")
         else:
             print(f"{n} not perfect")
