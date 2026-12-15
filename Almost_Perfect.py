@@ -76,6 +76,7 @@ def main():
             combs = list(combinations(factors,i))
 
             for c in combs:
+                print(prod(c))
                 tsum += prod(c)
 
             i -= 1
