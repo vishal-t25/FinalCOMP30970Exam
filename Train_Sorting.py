@@ -1,39 +1,42 @@
 from collections import deque
 
-num_trains = int(input())
 
-if num_trains == 0:
-    print(0)
-    exit()
+def main():
+    num_trains = int(input())
 
-#trains = deque()
+    if num_trains == 0:
+        print(0)
+        return
 
-dp = [deque()]
+    #trains = deque()
 
-for _ in range(num_trains):
-    curr_dp = []
+    dp = [deque()]
 
-    weight = int(input())
+    for _ in range(num_trains):
+        curr_dp = []
 
-    for c in dp:
-        curr_dp.append(c)
+        weight = int(input())
 
-        if c and c[0] > weight:
-            c.appendleft(weight)
-            curr_dp.append(c)
-        elif c and c[-1] < weight:
-            c.append(weight)
-            curr_dp.append(c)
-        elif not c:
-            c.append(weight)
+        for c in dp:
             curr_dp.append(c)
 
-        
-    dp = curr_dp
+            if c and c[0] > weight:
+                c.appendleft(weight)
+                curr_dp.append(c)
+            elif c and c[-1] < weight:
+                c.append(weight)
+                curr_dp.append(c)
+            elif not c:
+                c.append(weight)
+                curr_dp.append(c)
 
-max_len = -1
-for d in dp:
-    max_len = max(max_len, len(d))
+            
+        dp = curr_dp
 
-print(max_len)
+    max_len = -1
+    for d in dp:
+        max_len = max(max_len, len(d))
 
+    print(max_len)
+
+main()
