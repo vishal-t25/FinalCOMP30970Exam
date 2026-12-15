@@ -25,7 +25,7 @@ def main():
 
         rotations.add(r)
 
-
+    possible = False
 
     for r in rotations:
         rotated_times = list(map(lambda x: (x - r) % 360000 , times2))
@@ -36,8 +36,12 @@ def main():
             if times1[i] != rotated_times[i]:
                 continue
 
-        print("possible")
-        return
+            if i == n-1:
+                possible = True
+
+        if possible:
+            print("possible")
+            return
 
     print("impossible")
     
