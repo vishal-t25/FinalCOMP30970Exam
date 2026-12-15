@@ -15,7 +15,7 @@ def main():
                 marked[j] = True
         return primes
 
-    def find_factors_sum(x):
+    '''def find_factors_sum(x):
         sum = 1
         factors = set()
         for i in range (2, int(sqrt(x) + 1)):
@@ -29,7 +29,27 @@ def main():
                     sum += j + (x//j)
                 j = j * i
 
-        return sum
+        return sum'''
+
+
+    def find_prime_factors(primes, number):
+
+        factors = []
+
+        for prime in primes:
+            count = 0
+            while number % prime == 0:
+                count+=1
+                number //= prime
+
+            if count == 0:
+                continue
+            factors.append((prime,count))
+
+        return factors
+
+
+
 
     for line in sys.stdin:
         if not line: break
@@ -37,15 +57,15 @@ def main():
         
         #print(n)
 
-        s = find_factors_sum(n)
+        s = 0
 
 
-        primes = sieve(int(sqrt(n))+1)
+        primes = sieve(n)
 
         sum = 1
 
-
-
+        f = find_prime_factors(primes, n)
+        print(f)
 
 
 
