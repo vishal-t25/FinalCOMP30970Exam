@@ -7,7 +7,7 @@ num_trains = int(input())
 dp = [deque()]
 
 for _ in range(num_trains):
-    curr_dp = dp
+    curr_dp = []
 
     weight = int(input())
 
@@ -25,7 +25,6 @@ for _ in range(num_trains):
             curr_dp.append(c)
 
         
-
     dp = curr_dp
 
 max_len = -1
