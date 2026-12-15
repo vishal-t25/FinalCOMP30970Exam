@@ -42,7 +42,7 @@ def main():
             if appended:
                 continue
 
-        #print(f"{dp}\n")  
+        print(f"{dp}\n")  
 
     max_len = -1
     for d in dp:
