@@ -1,8 +1,11 @@
 from collections import deque
-
+import sys
 
 def main():
-    num_trains = int(input())
+
+    inp = sys.stdin.read().split()
+
+    num_trains = int(inp[0])
 
     if num_trains == 0:
         print(0)
@@ -10,8 +13,10 @@ def main():
 
     dp = [deque()]
 
-    for _ in range(num_trains):
-        weight = int(input())
+
+
+    for i in range(1,num_trains+1):
+        weight = int(inp[i])
 
         i = 0
         n = len(dp)
@@ -30,7 +35,7 @@ def main():
                 c.append(weight)
                 dp.append(c)
 
-        print(f"{dp}\n")  
+        #print(f"{dp}\n")  
 
     max_len = -1
     for d in dp:
