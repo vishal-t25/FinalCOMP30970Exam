@@ -28,7 +28,7 @@ for _ in range(num_commands):
                 new = Teque(prev = tail, val = v)
                 tail.next = new
             else:
-                tail = Teque(val = v)
+                tail.val = v
 
             size+=1
             if mid.next and (size +1) % 2 == 1:
@@ -38,7 +38,7 @@ for _ in range(num_commands):
                 new = Teque(next = head, val = v)
                 head.prev = new
             else:
-                head = Teque(val = v)
+                head.val = v
             size+=1
             if mid and mid.next and (size +1) % 2 == 1:
                 mid = mid.next
@@ -49,7 +49,7 @@ for _ in range(num_commands):
                 mid.next = new
                 mid = new
             else:
-                mid = Teque(val=v)
+                mid.val = v
             size+=1
             if mid.next and (size +1) % 2 == 1:
                 mid = mid.next
