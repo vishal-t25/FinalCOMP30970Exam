@@ -4,8 +4,8 @@ from math import sqrt
 def main():
 
     def find_factors_sum(x):
-        sum = 0
-        for i in range (1, int(sqrt(x) + 1)):
+        sum = 1
+        for i in range (2, int(sqrt(x) + 1)):
             j = i
             while (x % j == 0):
                 sum += j
