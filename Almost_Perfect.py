@@ -69,10 +69,10 @@ def main():
 
         print(factors)
 
-        i = len(factors) - 1
+        i = len(factors)
 
         while i > 0:
-            tsum += sum(list(map(sum,permutations(factors,i))))
+            tsum += sum(list(map(sum,combinations(factors,i))))
             i -= 1
 
         print(tsum)
