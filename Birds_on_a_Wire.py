@@ -2,6 +2,10 @@ def main():
     length_wire, distance_between, num_birds = map(int, input().split())
 
     if num_birds == 0:
+        if length_wire < 12:
+            print(0)
+            return
+
         count = ((length_wire - 12) // distance_between)+1
         print(count)
         return
