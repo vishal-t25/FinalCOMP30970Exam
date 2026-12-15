@@ -29,7 +29,7 @@ def main():
                 c.append(weight)
                 curr_dp.append(c)
 
-        print(curr_dp)  
+        print(f"{curr_dp}\n")  
         dp = curr_dp
 
     max_len = -1
