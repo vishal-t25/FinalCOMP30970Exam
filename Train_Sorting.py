@@ -22,22 +22,22 @@ def main():
         n = len(dp)
         for i in range(n-1,-1,-1):
             c = dp[i].copy()
-            appended = False
+            #appended = False
 
             #print(c)
 
             if c and c[0] > weight:
                 c.appendleft(weight)
                 dp.append(c)
-                appended = True
+                #appended = True
             elif c and c[-1] < weight:
                 c.append(weight)
                 dp.append(c)
-                appended = True
+                #appended = True
             elif not c:
                 c.append(weight)
                 dp.append(c)
-                appended = True
+                #appended = True
 
             if appended:
                 continue
