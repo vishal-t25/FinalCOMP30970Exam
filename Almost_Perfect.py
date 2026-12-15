@@ -36,10 +36,20 @@ def main():
 
         primes = sieve(int(sqrt(n))+1)
 
-        #for g
+        sum = 1
+        for p in primes:
+            x = p
+            num = n
+            if num % x == 0:
+                sum += x
+                x = p*x
+
+        s = sum
+                
 
 
-        print(primes)
+
+        print(sum)
 
 
         if abs(s - n) == 0:
