@@ -73,7 +73,7 @@ def main():
 
         while i > 0:
 
-            combs = list(combinations(factors,i))
+            combs = list(set((combinations(factors,i))))
 
             for c in combs:
                 print(prod(c))
