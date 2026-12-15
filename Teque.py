@@ -59,7 +59,7 @@ for _ in range(num_commands):
             curr = head
             while i > 0:
                 curr = curr.next
-
+                i -= 1
             print(curr.val)
 
         
