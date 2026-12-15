@@ -37,6 +37,7 @@ def main():
                 continue
 
             if i == n-1:
+                print(rotated_times)
                 possible = True
 
         if possible:
