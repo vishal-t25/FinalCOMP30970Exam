@@ -1,5 +1,5 @@
 import sys
-from math import sqrt
+from math import prod
 
 from itertools import combinations,permutations, product
 
@@ -76,7 +76,7 @@ def main():
             combs = combinations(factors,i)
 
             for c in combs:
-                tsum += product(combs)
+                tsum += prod(combs)
 
             i -= 1
 
