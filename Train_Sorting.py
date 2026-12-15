@@ -23,7 +23,7 @@ def main():
     for i in range(2,num_trains+1):
         weight = int(inp[i])
 
-        if weight < max and weight > min:
+        if weight < max_w and weight > min_w:
             continue
 
         i = 0
