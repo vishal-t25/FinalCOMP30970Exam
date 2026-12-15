@@ -6,7 +6,7 @@ for _ in range(num_birds):
 
 birds.sort()
 
-count = num_birds
+count = 0
 
 left = birds[0] - 6
 
