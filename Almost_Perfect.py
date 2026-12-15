@@ -64,11 +64,6 @@ def main():
 
         factors = find_prime_factors(primes, n)
 
-        for i in range(len(factors)):
-            for j in range(i+1, len(factors)):
-                x = factors[i][1]
-                while x > 0:
-
 
 
 
