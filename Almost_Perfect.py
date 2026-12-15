@@ -72,6 +72,7 @@ def main():
 
         while i > 0:
             tsum += sum(list(map(sum,permutations(factors,i))))
+            i -= 1
 
         print(tsum)
 
