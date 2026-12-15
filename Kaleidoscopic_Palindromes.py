@@ -28,7 +28,7 @@ gen(pals, "11")
 
 cur = pals
 
-for base in range(3, k+1):
+for base in range(3, bases+1):
     cur = {x for x in cur if is_pal(x,base)}
 
 print(sum(a<=x<= b for x in cur))
