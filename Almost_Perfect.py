@@ -3,6 +3,18 @@ from math import sqrt
 
 def main():
 
+    def sieve(n):
+        marked = [False] * (n + 1)
+        primes = []
+        for i in range(2, n + 1):
+            if marked[i]:
+                continue
+            primes.append(i)
+            step = i
+            for j in range(i * i, n + 1, step):
+                marked[j] = True
+        return primes
+
     def find_factors_sum(x):
         sum = 1
         for i in range (2, int(sqrt(x) + 1)):
@@ -21,6 +33,12 @@ def main():
 
         s = find_factors_sum(n)
 
+
+        g = sieve(n)
+
+        print(g)
+
+        
         if abs(s - n) == 0:
             print(f"{n} perfect")
         elif abs(s - n) <= 2:
