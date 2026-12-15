@@ -46,8 +46,8 @@ def main():
                 c.append(weight)
                 dp.append(c)
 
-            max_w = min(max, c[-1])
-            min_w = max(min, c[0])
+            max_w = min(max_w, c[-1])
+            min_w = max(min_w, c[0])
                 
 
         print(f"{dp}\n")  
