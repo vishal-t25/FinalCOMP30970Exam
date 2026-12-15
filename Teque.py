@@ -40,7 +40,7 @@ for _ in range(num_commands):
             else:
                 head = Teque(val = v)
             size+=1
-            if mid.next and (size +1) % 2 == 1:
+            if mid and mid.next and (size +1) % 2 == 1:
                 mid = mid.next
             
         case "push_middle":
