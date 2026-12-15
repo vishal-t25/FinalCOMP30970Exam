@@ -11,7 +11,7 @@ def main():
     dp = [deque()]
 
     for _ in range(num_trains):
-        curr_dp = []
+        curr_dp = [deque()]
 
         weight = int(input())
 
