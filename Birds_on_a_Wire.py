@@ -31,8 +31,8 @@ def main():
 
         curr_dist = birds[j] - birds[i]
 
-        print(birds[j] - birds[i])
-        print(curr_dist// distance_between)
+        #print(birds[j] - birds[i])
+        #print(curr_dist// distance_between)
 
         count += max((curr_dist// distance_between) - 1, 0)
 
