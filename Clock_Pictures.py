@@ -7,15 +7,21 @@ def main():
 
     diff = times1[-1]
 
-    times2 = list(map(lambda x: (x - diff) % 360000 , list(map(int, input().split()))))
+    inp = list(map(int, input().split()))
+
+    times2 = list(map(lambda x: (x - diff) % 360000 , inp))
+
+    times3 = list(map(lambda x: (x - diff) % 180000 , inp))
+
+    #times3 = list(map(lambda x: (x - diff) % 180000, inp))
 
     times2.sort()
 
-    print(times1)
-    print(times2)
+    #print(times1)
+    #print(times2)
 
     for i in range(n):
-        if times1[i] != times2[i]:
+        if times1[i] != times2[i] and times1[i] != times3[i]:
             print("impossible")
             return
 
