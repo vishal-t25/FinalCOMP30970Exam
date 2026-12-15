@@ -64,6 +64,7 @@ def main():
 
         factors = find_prime_factors(primes, n)
 
+        print(factors)
 
 
 
