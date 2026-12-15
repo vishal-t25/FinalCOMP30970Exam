@@ -16,7 +16,7 @@ def main():
         weight = int(input())
 
         for c in dp:
-            print(c)
+            #print(c)
             curr_dp.append(c)
 
             if c and c[0] > weight:
@@ -29,7 +29,7 @@ def main():
                 c.append(weight)
                 curr_dp.append(c)
 
-        print(curr_dp)  
+        #print(curr_dp)  
         dp = curr_dp
 
     max_len = -1
