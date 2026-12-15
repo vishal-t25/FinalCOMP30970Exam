@@ -20,7 +20,7 @@ def main():
 
         i = 0
         n = len(dp)
-        for i in range(n,0,-1):
+        for i in range(n-1,-1,-1):
             c = dp[i].copy()
             appended = False
 
