@@ -2,6 +2,10 @@ from collections import deque
 
 num_trains = int(input())
 
+if num_trains == 0:
+    print(0)
+    exit()
+
 #trains = deque()
 
 dp = [deque()]
