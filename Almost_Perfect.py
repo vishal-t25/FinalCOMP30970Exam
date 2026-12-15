@@ -14,13 +14,13 @@ def main():
         if not line: break
         n = int(line.strip())
         
-        print(n)
+        #print(n)
 
         s = find_factors_sum(n)
 
         if abs(s - n) == 0:
             print(f"{n} perfect")
-        if abs(s - n) <= 2:
+        elif abs(s - n) <= 2:
             print(f"{n} almost perfect")
         else:
             print(f"{n} not perfect")
