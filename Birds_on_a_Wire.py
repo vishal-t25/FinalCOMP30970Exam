@@ -33,6 +33,8 @@ def main():
 
         count += (curr_dist// distance_between)
 
+        i += 1
+
 
 
 
