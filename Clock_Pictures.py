@@ -29,6 +29,7 @@ def main():
 
     #print(times1)
     for r in rotations:
+        possible = True
         rotated_times = list(map(lambda x: (x - r) % 360000 , times2))
 
         rotated_times.sort()
