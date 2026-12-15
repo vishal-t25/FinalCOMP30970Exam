@@ -8,8 +8,6 @@ def main():
         print(0)
         return
 
-    #trains = deque()
-
     dp = [deque()]
 
     for _ in range(num_trains):
@@ -30,7 +28,7 @@ def main():
                 c.append(weight)
                 curr_dp.append(c)
 
-            
+        print(curr_dp)  
         dp = curr_dp
 
     max_len = -1
