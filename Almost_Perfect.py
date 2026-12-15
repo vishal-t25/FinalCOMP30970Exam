@@ -17,10 +17,16 @@ def main():
 
     def find_factors_sum(x):
         sum = 1
+        factors = {}
         for i in range (2, int(sqrt(x) + 1)):
             j = i
             while (x % j == 0):
-                sum += j + (x//j)
+                if j in factors:
+                    continue
+                elif x//j in factors:
+                    sum += j
+                else:
+                    sum += j + (x//j)
                 j = j * i
 
         return sum
