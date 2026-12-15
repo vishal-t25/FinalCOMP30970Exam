@@ -66,6 +66,8 @@ def main():
 
         factors = find_prime_factors(primes, n)
 
+        factors.append(1)
+
         print(factors)
 
         i = len(factors) - 1
