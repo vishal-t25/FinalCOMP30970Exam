@@ -12,14 +12,19 @@ for _ in range(num_trains):
     weight = int(input())
 
     for c in dp:
-        curr_dp.append(*c)
+        curr_dp.append(c)
 
         if c and c[0] > weight:
             c.appendleft(weight)
+            curr_dp.append(c)
         elif c and c[-1] < weight:
             c.append(weight)
+            curr_dp.append(c)
         elif not c:
             c.append(weight)
+            curr_dp.append(c)
+
+        
 
     dp = curr_dp
 
