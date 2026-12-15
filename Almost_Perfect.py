@@ -67,7 +67,7 @@ def main():
         factors = find_prime_factors(primes, n)
 
 
-        print(factors)
+        #print(factors)
 
         i = len(factors) - 1
 
@@ -76,13 +76,13 @@ def main():
             combs = list(set((combinations(factors,i))))
 
             for c in combs:
-                print(prod(c))
+                #print(prod(c))
                 tsum += prod(c)
 
             i -= 1
 
 
-        print(tsum)
+        #print(tsum)
 
         if abs(tsum - n) == 0:
             print(f"{n} perfect")
