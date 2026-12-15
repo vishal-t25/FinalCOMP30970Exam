@@ -8,7 +8,7 @@ def main():
         print(0)
         return
 
-    dp = [deque()]
+    dp = {deque()}
 
     for _ in range(num_trains):
         curr_dp = [deque()]
