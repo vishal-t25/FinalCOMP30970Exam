@@ -1,12 +1,15 @@
 import sys
+from math import sqrt
 
 def main():
 
     def find_factors_sum(x):
         sum = 0
-        for i in range (1, x//2 + 1):
-            if (x % i == 0):
-                sum += i
+        for i in range (1, sqrt(x) + 1):
+            j = i
+            while (x % j == 0):
+                sum += j
+                j = j* i
 
         return sum
 
