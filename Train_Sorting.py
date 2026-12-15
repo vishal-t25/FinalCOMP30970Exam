@@ -11,13 +11,12 @@ def main():
     dp = [deque()]
 
     for _ in range(num_trains):
-        curr_dp = [deque()]
+        curr_dp = dp
 
         weight = int(input())
 
         for c in dp:
             print(c)
-            curr_dp.append(c)
 
             if c and c[0] > weight:
                 c.appendleft(weight)
