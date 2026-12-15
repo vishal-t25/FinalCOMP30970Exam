@@ -7,7 +7,7 @@ def main():
 
     diff = times1[-1]
 
-    times2 = list(map(lambda x: (x - diff) % 3600000 , list(map(int, input().split()))))
+    times2 = list(map(lambda x: (x - diff) % 360000 , list(map(int, input().split()))))
 
     times2.sort()
 
