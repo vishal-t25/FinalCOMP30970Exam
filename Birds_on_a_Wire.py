@@ -31,6 +31,8 @@ def main():
 
         curr_dist = birds[j] - birds[i]
 
+        print(birds[j] - birds[i])
+
         count += (curr_dist// distance_between)
 
         i += 1
