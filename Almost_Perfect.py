@@ -1,6 +1,8 @@
 import sys
 from math import sqrt
 
+from itertools import permutations
+
 def main():
 
     def sieve(n):
@@ -60,29 +62,18 @@ def main():
 
         primes = sieve(n)
 
-        sum = 1
+        tsum = 1
 
         factors = find_prime_factors(primes, n)
 
         print(factors)
 
+        i = len(factors) - 1
 
+        while i > 0:
+            tsum += sum(permutations(factors) , i)
 
-
-        for p in primes:
-            x = p
-            num = n
-            if num % x == 0:
-                sum += x
-                x = p*x
-
-        
-                
-
-
-
-        print(s)
-
+        print(tsum)
 
         if abs(s - n) == 0:
             print(f"{n} perfect")
