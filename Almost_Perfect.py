@@ -72,7 +72,12 @@ def main():
         i = len(factors) - 1
 
         while i > 0:
-            tsum += sum(list(map(product,combinations(factors,i))))
+
+            combs = combinations(factors,i)
+
+            for c in combs:
+                tsum += product(combs)
+
             i -= 1
 
 
