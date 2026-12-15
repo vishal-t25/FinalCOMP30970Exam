@@ -3,6 +3,7 @@ def main():
 
     if num_birds == 0:
         count = (length_wire - 12) // distance_between
+        print(count)
         return
     
     birds = []
